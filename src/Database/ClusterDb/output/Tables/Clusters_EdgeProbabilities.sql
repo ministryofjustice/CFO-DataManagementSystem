@@ -7,3 +7,7 @@
     [Probability]   DECIMAL (18, 17) NOT NULL
 );
 
+GO
+
+CREATE CLUSTERED INDEX [ix_Clusters_EdgeProbabilities_SourceName]
+    on [output].[Clusters_EdgeProbabilities] ( [SourceKey] );
