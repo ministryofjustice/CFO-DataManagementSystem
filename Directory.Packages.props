@@ -56,7 +56,7 @@
     <PackageVersion Include="Rebus" Version="8.9.5" />
     <PackageVersion Include="Rebus.RabbitMq" Version="10.1.2" />
     <PackageVersion Include="Rebus.ServiceProvider" Version="10.7.2" />
-    <PackageVersion Include="Sentry.Serilog" Version="6.12.1" />
+    <PackageVersion Include="Sentry.Serilog" Version="7.0.0" />
     <PackageVersion Include="Serilog.Extensions.Hosting" Version="10.0.0" />
     <PackageVersion Include="Serilog.Settings.Configuration" Version="10.0.1" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
