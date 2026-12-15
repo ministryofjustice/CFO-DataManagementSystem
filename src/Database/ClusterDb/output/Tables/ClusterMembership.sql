@@ -10,4 +10,9 @@
 GO
 CREATE UNIQUE CLUSTERED INDEX [ClusteredIndex-20240611-145416]
     ON [output].[ClusterMembership]([NodeName] ASC, [NodeKey] ASC);
+GO
+
+CREATE NONCLUSTERED INDEX [idx_ClusterMembership_ClusterId] 
+    ON [output].[ClusterMembership] ([ClusterId]);
+
 

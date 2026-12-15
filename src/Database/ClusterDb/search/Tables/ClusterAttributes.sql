@@ -25,3 +25,8 @@ GO
 CREATE CLUSTERED INDEX [ClusteredIndex-20240612-140400]
     ON [search].[ClusterAttributes]([UPCI2] ASC);
 
+GO
+
+CREATE NONCLUSTERED INDEX [idx_ClusterAttributes_ClusterId]
+    ON [search].[ClusterAttributes] ([ClusterId]);
+
